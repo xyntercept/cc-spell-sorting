@@ -34,7 +34,7 @@ let call7posts = [0,0.0001,1/8,1/7,1/6,1/5,1/4,2/7,1/3,3/8,2/5,3/7,1/2,4/7,3/5,5
 let call8posts = [0,1/8,1/7,1/6,1/5,1/4,2/7,1/3,3/8,2/5,3/7,1/2,4/7,3/5,5/8,2/3,5/7,3/4,4/5,5/6,6/7,7/8,1];
 
 function getAllResults(inputCalls) {
-    return [...getFthofResult(0,0,0,inputCalls),...getFthofResult(1,0,0,inputCalls),...getFthofResult(0,1,0,inputCalls),...getFthofResult(0,0,1,inputCalls)].join();
+    return [...getFthofResult(0,0,0,inputCalls),...getFthofResult(1,0,0,inputCalls),...getFthofResult(0,1,0,inputCalls),...getFthofResult(0,0,1,inputCalls),...getFthofResult(0,1,1,inputCalls)].join();
 }
 
 let allSpells = [ ];
