@@ -49,6 +49,6 @@ for (let i8 = 0; i8 < call8posts.length-1; i8++) {
     let res = getAllResults([0,0,0, (call3posts[i3]+call3posts[i3+1])/2, (call4posts[i4]+call4posts[i4+1])/2, (call5posts[i5]+call5posts[i5+1])/2, (call6posts[i6]+call6posts[i6+1])/2, (call7posts[i7]+call7posts[i7+1])/2, (call8posts[i8]+call8posts[i8+1])/2]);
     if (!allSpells.includes(res)) {
         allSpells.push(res);
-        allOdds.push((call3posts[i3+1]-call3posts[i3])*(call4posts[i4+1]-call4posts[i4])*(call5posts[i5+1]-call5posts[i5])*(call6posts[i6+1]-call6posts[i6])*(call7posts[i7+1]-call7posts[i7])*(call8posts[i8+1]-call8posts[i8]));
     }
+    allSpells[allSpells.indexOf(res)] += allOdds.push((call3posts[i3+1]-call3posts[i3])*(call4posts[i4+1]-call4posts[i4])*(call5posts[i5+1]-call5posts[i5])*(call6posts[i6+1]-call6posts[i6])*(call7posts[i7+1]-call7posts[i7])*(call8posts[i8+1]-call8posts[i8]));
 }}}}}}
